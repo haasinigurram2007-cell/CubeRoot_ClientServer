@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cube Root Calculator</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #eaf0f8;
+            padding: 60px;
+        }
+
+        .container {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            max-width: 400px;
+            margin: auto;
+            box-shadow: 0 4px 15px #bbb;
+        }
+
+        input, button {
+            padding: 12px;
+            margin: 10px;
+            font-size: 16px;
+        }
+
+        button {
+            background: #1769aa;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        h2 {
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Cube Root Calculator</h1>
+
+    <p>Enter a number to calculate its cube root</p>
+
+    <form method="POST">
+
+        <input type="number"
+               step="any"
+               name="number"
+               placeholder="Enter a number"
+               required>
+
+        <br>
+
+        <button type="submit">Calculate</button>
+
+    </form>
+
+    {% if result is not none %}
+        <h2>Result: {{ "%.4f"|format(result) }}</h2>
+    {% endif %}
+
+</div>
+
+</body>
+</html>
